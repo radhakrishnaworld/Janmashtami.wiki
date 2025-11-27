@@ -1,6 +1,4 @@
 ## Janmashtami mashtami – The Divine Birth of Lord Krishna
-![jan](https://github.com/user-attachments/assets/c1c4b0eb-d72f-49e8-8fd4-732738980115)
-
 ### ## ### Janmashtami is one of the most celebrated and spiritually uplifting festivals in India, marking the birth of Lord Krishna, the eighth avatar of Lord Vishnu. Observed with deep devotion and joy, Krishna Janmashtami reminds humanity of the eternal message of love, righteousness, and the triumph of good over evil.
 
 ### ## ### According to Hindu scriptures, Lord Krishna was born in Mathura, in the prison of King Kansa, during the midnight hour on the eighth day (Ashtami) of the dark fortnight in the month of Bhadrapada. His divine birth was no ordinary event—it symbolized the descent of the Supreme Consciousness into the mortal world to restore Dharma (righteousness).
